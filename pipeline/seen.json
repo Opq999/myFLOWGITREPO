@@ -32576,8 +32576,32 @@
     "c2bd7953104652e48b060cb836c5b0b220f5916987e34c7cb4215ee5c922c5b1": {
       "url": "https://huggingface.co/blog/video-trainium3",
       "date": "2026-11-27"
+    },
+    "2e3a0f98b1156c788ba62fed088476a5876ab5b966603d53bd07a68867b14471": {
+      "url": "https://news.ycombinator.com/item?id=50638647",
+      "date": "2026-11-28"
+    },
+    "9e4ae7f8dcf438b2715795872bfbbdbe0309da82692efe9bde89646e34de759c": {
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
+      "date": "2026-11-28"
+    },
+    "845dff761b2978ce3eaa250dbe5d5f47d5880912c96931c80c8598466ba78d43": {
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "date": "2026-11-28"
+    },
+    "4fb8ef7a2b51ab3040758a6816d5b11c93ccfb081a356fea519ee60c20e79e89": {
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp",
+      "date": "2026-11-28"
+    },
+    "ca54f43c56dfbb3b92f625a4e99a1e472d3cfd18dc39cd5948d9a704fecc5322": {
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market",
+      "date": "2026-11-28"
+    },
+    "bf74e6c19e53c3fdc447337258fd10ff42056c4c47682a12f6255dca716e3956": {
+      "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i",
+      "date": "2026-11-28"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 1
+  "dailyPage": 2
 }
