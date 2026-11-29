@@ -32600,8 +32600,20 @@
     "bf74e6c19e53c3fdc447337258fd10ff42056c4c47682a12f6255dca716e3956": {
       "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i",
       "date": "2026-11-28"
+    },
+    "11d9b5bfe93e11cd374749cb428c9f49bb293d8a709f86f518e7fb822682b440": {
+      "url": "https://news.ycombinator.com/item?id=50684551",
+      "date": "2026-11-29"
+    },
+    "e9d4642a1f7c3555a5a6fbde81b844dba6d68f7a2d86340a428e40dfa8435358": {
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "date": "2026-11-29"
+    },
+    "26a48ef67e2ddeb133279d360003dd8201edfcb4d83813dd5f73ad56b9ef3e2a": {
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+      "date": "2026-11-29"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 2
+  "dailyPage": 3
 }
