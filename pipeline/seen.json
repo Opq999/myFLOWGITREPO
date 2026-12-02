@@ -32656,8 +32656,72 @@
     "5308b84da02e90c5618a4835cdd0f7fe69b5579cf4624a732aa7c436c7e6b22c": {
       "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
       "date": "2026-11-30"
+    },
+    "62e8e92eeec2c78afa97ca4faae7d17364d5c795b40764c61b06dd40a65d331e": {
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
+      "date": "2026-12-02"
+    },
+    "5e0ab50437b6d30a320c38a4c400136cc3324319a1c11e584f3f8e32e1696db5": {
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2",
+      "date": "2026-12-02"
+    },
+    "d55d33eb3a8140974d12253209fbc1fa36825ac9e7e09e2e35668a2bc58112c8": {
+      "url": "https://simonwillison.net/2026/Dec/1/ty",
+      "date": "2026-12-02"
+    },
+    "0d7d2ed84f91dc41f3362493e163b59c29239b75beb7385431387e5f3c2a4d07": {
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
+      "date": "2026-12-02"
+    },
+    "40767f2242060206ad4db80486644705d7f22f3978b7b0f8b363f3366668c33a": {
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
+      "date": "2026-12-02"
+    },
+    "dd91bbeb33a5350870850c6f1d35c41a48a66ceaca6ebdae41cbd9d852b9fe58": {
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress",
+      "date": "2026-12-02"
+    },
+    "8a1e43faf94f8f8a53ebec405cd085f506e1995a58dc97e79e6efa7b94c23a0a": {
+      "url": "https://simonwillison.net/2026/Nov/23/llm-glm",
+      "date": "2026-12-02"
+    },
+    "686d9e84c7a18864ef622a857f00f07608124b11874bd2b275cc6ce9eba7a78c": {
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
+      "date": "2026-12-02"
+    },
+    "4113047386f9252fa4e9ab0453d2ab044c2065c64a05930f3be7223db8ef650d": {
+      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
+      "date": "2026-12-02"
+    },
+    "fa677352e65f0c863b342ca1afc2accb27c0823dedc24fb583f4c209a6fd6f1c": {
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead",
+      "date": "2026-12-02"
+    },
+    "a17949306a9a84be29d39ac5be5f2352689cd0a4b78451ab265add9517713d90": {
+      "url": "https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai",
+      "date": "2026-12-02"
+    },
+    "ee4f4765ef2148cf7589497e2f1daaeecbc1c2dbd45dbe00b62370e314c2fbde": {
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "date": "2026-12-02"
+    },
+    "4429878c784dc5cc2cd1ea664f8280d6f6bcd1125fcd9140752ada7f509dcda7": {
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "date": "2026-12-02"
+    },
+    "167cc122864d48b1c744ab35a65e8e3c7879add63ac6feb4ffbd9950ca3c9e62": {
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "date": "2026-12-02"
+    },
+    "10d2162787d225ebcdd5949b424aae370e3e955f7ede4f8614471f9f15e23718": {
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "date": "2026-12-02"
+    },
+    "be528e562cbf2f4c5814fb9a134bdb5a28469d98b7329f0c923fad0a297a5d46": {
+      "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+      "date": "2026-12-02"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 4
+  "dailyPage": 5
 }
