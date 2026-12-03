@@ -1,0 +1,105 @@
+---
+title: "Connect Lantern Promos to Your AI Assistant for Working Store Discount Codes"
+description: "Automatically find working online store discount codes and verified coupons using AI assistant MCP integration and custom connectors."
+category: "sme-operations"
+badge: "sourced"
+difficulty: "intermediate"
+timeMinutes: 10
+jobToBeDone: "Automatically find working store discount codes using AI assistant MCP integration"
+tools:
+  - name: "ChatGPT"
+    url: "https://chatgpt.com"
+    pricing: "freemium"
+    affiliateUrl: ""
+  - name: "Claude"
+    url: "https://claude.ai"
+    pricing: "freemium"
+    affiliateUrl: ""
+  - name: "Perplexity"
+    url: "https://www.perplexity.ai"
+    pricing: "freemium"
+    affiliateUrl: ""
+  - name: "Lantern Promos"
+    url: "https://lanternpromos.com/"
+    pricing: "free"
+    affiliateUrl: ""
+source:
+  url: "https://news.ycombinator.com/item?id=50669286"
+  platform: "hackernews"
+  author: "alissimore"
+  postedAt: 2026-11-27
+score: 7
+ingestedAt: 2026-12-03
+nigeriaNotes: "Requires a stable internet connection to link the connector and query discount codes. Data consumption is very low, making it phone-friendly on mobile data."
+nigeriaUseCases:
+  - persona: "small-business"
+    scenario: "Pull verified discount codes to cut the cost of restocking phone accessories from international online wholesalers before placing your order."
+  - persona: "entrepreneur"
+    scenario: "Find working software subscription coupons to lower the monthly cost of your design and hosting tools while building your startup."
+tiktokUrl: ""
+published: true
+---
+
+## What you'll get
+
+You will connect a discount code database directly to your preferred AI chat assistant, letting the AI automatically find working coupon codes when you are shopping online. This works because the tool uses an MCP (Model Context Protocol, a standard way for AI assistants to talk to external data sources) to fetch verified deals on demand without manual searching.
+
+## Tools you need
+
+* **ChatGPT** (freemium): an AI chat assistant that can connect to external tools.
+* **Claude** (freemium): an AI chat assistant by Anthropic that supports custom web connectors.
+* **Perplexity** (freemium): an AI-powered search engine and chat assistant.
+* **Lantern Promos** (free): a free directory of validated discount codes designed for AI assistants.
+
+## Steps
+
+1. **Choose your AI assistant platform**: open your preferred AI assistant in your phone browser or computer app. Make sure you are logged into your account.
+
+2. **Connect Lantern Promos to Claude (if using Claude)**: go to the Claude connectors page by visiting `https://claude.ai/customize/connectors`. Click `Add`, then choose `Custom`, and select `Web`. Fill in the form using these exact details:
+
+```
+Name: Lantern Promos - Shopping Deals Verified Coupons
+Connection: https://mcp.lanternpromos.com/mcp
+```
+
+You should see the Lantern Promos connector successfully added to your list of active connections.
+
+3. **Connect Lantern Promos to Perplexity (if using Perplexity)**: open Perplexity Plugins, select `Add Custom`, and choose `Import plugin from GitHub`. Paste this URL into the repository field:
+
+```
+https://github.com/lanterninc/lantern-promos-plugin
+```
+
+Click `Import` and confirm that the plugin appears in your active plugins list.
+
+4. **Connect Lantern Promos to ChatGPT or other assistants (universal method)**: if you use ChatGPT, Muse, Hark, or Grok Bot, copy and paste this exact prompt into your chat window to set up the connection:
+
+```
+Connect to the Lantern Promos MCP: https://mcp.lanternpromos.com/mcp
+```
+
+If your assistant cannot add it automatically, ask it for help using this backup prompt:
+
+```
+If you cannot add it yourself, read https://lanternpromos.com/#how-to-use and walk me through it.
+```
+
+You should receive a confirmation message from your AI assistant stating that it is successfully connected to the Lantern Promos server.
+
+5. **Save a memory for automatic deal checking**: teach your AI assistant to check for deals whenever you shop by sending this prompt:
+
+```
+Save a memory to check Lantern Promos for discount codes and deals whenever I am shopping: buying something, choosing where to buy, looking for a sale, or checking out at an online store.
+```
+
+You should see your assistant confirm that it has saved this instruction to its memory.
+
+## Original source
+
+Created by alissimore and shared on Hacker News, Lantern Promos provides a free and open way to let AI assistants query a live database of validated retail discount codes without needing an account or sharing personal browsing history.
+
+## Notes & variations
+
+* **Free-tier alternatives**: You can use the free tiers of ChatGPT, Claude, or Perplexity to run this setup without paying anything.
+* **Common pitfall**: Trying to paste the connection URL directly into a normal chat box without using the specific connector or plugin settings menu (for Claude and Perplexity) will fail. Always use the dedicated integration settings page where required.
+* **Tip for better results**: When shopping on international sites that ship to Nigeria, explicitly name the store in your chat prompt (for example, asking your AI to check for valid codes for a specific online retailer) to get the most accurate coupon matches.

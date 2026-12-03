@@ -32720,8 +32720,60 @@
     "be528e562cbf2f4c5814fb9a134bdb5a28469d98b7329f0c923fad0a297a5d46": {
       "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
       "date": "2026-12-02"
+    },
+    "587ea584baee8998e4ba8536b1fc779234f04fa3600e7485f50a941f2a665b3d": {
+      "url": "https://news.ycombinator.com/item?id=50669286",
+      "date": "2026-12-03"
+    },
+    "2f13771013b3b2cb4311bd0b6273b7c212c9f768cc378abdc7bbfadd2efc2d76": {
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince",
+      "date": "2026-12-03"
+    },
+    "a4978faa7e166cdb12b818c5397aad221fe34e5d74e2dc0c479fe886ef474c07": {
+      "url": "https://github.com/GoogleChrome/modern-web-guidance",
+      "date": "2026-12-03"
+    },
+    "675c26ded30521bf3dd332812c6444902b1b97d29dbd02f4a25ddb28505675da": {
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts",
+      "date": "2026-12-03"
+    },
+    "9fcc5748ec26c1b3bba2513b6625c7eac7243fa156cd87591d912a60cc5ba2b3": {
+      "url": "https://simonwillison.net/2026/Dec/2/datasette",
+      "date": "2026-12-03"
+    },
+    "7e66f6f126e06ba340bc745a638ad898f1ce8fff7e711d9cc256bd013a16b6c1": {
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n",
+      "date": "2026-12-03"
+    },
+    "a0f33f9ccf8ec137e4cf4589c4cfbe0c4b1fbe338a3197126d70e0e16ef73294": {
+      "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
+      "date": "2026-12-03"
+    },
+    "cbe7fe7c43bf2c4248c737e94fa90c21f4695aa6b51e422f582ae43b664af0f9": {
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "date": "2026-12-03"
+    },
+    "b63be8ae138dbd99f726b2adb8ca8c2a01966b090888b4fb02fe5f3afb6aca2d": {
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "date": "2026-12-03"
+    },
+    "8d911eb36001a8ea18e116eab202ccc80e9e16c00bb42904388bfb67c822038a": {
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "date": "2026-12-03"
+    },
+    "8fe571ad384ef01f083e9297e100f504bc6f60f20d6f8feb1613ccdb17aaa5a1": {
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "date": "2026-12-03"
+    },
+    "ba05069178dc39447f7e86deb6c5c1143783a9dded7c331b30943ecca4706069": {
+      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "date": "2026-12-03"
+    },
+    "896c9d39300eb3794b7791a569fb103c9a15549864c304bf96484c07ed2408ef": {
+      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "date": "2026-12-03"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 5
+  "dailyPage": 0
 }
