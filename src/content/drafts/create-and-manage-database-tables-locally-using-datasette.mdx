@@ -1,0 +1,71 @@
+---
+title: "Create and Manage Database Tables Locally Using Datasette"
+description: "Learn how to launch Datasette, create new database tables, insert data, and manage relationships directly from your command line tool."
+category: "sme-operations"
+badge: "sourced"
+difficulty: "intermediate"
+timeMinutes: 15
+jobToBeDone: "Create tables, insert data, and manage relationships in Datasette"
+tools:
+  - name: "Datasette"
+    url: "https://datasette.io"
+    pricing: "free"
+    affiliateUrl: ""
+  - name: "uvx"
+    url: "https://github.com/astral-sh/uv"
+    pricing: "free"
+    affiliateUrl: ""
+source:
+  url: "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
+  platform: "blog"
+  author: "Simon Willison"
+  postedAt: 2026-12-03
+score: 6
+ingestedAt: 2026-12-04
+nigeriaNotes: "Datasette runs completely offline once installed via uvx, meaning zero ongoing data usage after the initial tool download."
+tiktokUrl: ""
+published: false
+---
+
+## What you'll get
+
+By the end of this workflow, you will have a running local SQLite database managed through Datasette, where you can create tables, insert and update data, and set up relationships. This approach is ideal for small business owners and freelancers who need a lightweight, local database without setting up complicated server infrastructure.
+
+## Tools you need
+
+* **Datasette** (free): an open-source tool for exploring and publishing data.
+* **uvx** (free): a command line tool used to run Python applications instantly without a permanent install.
+
+## Steps
+
+1. **Open your terminal**: open your command line interface on your computer to prepare for launching the database.
+
+2. **Launch Datasette**: run the command below to start Datasette and create a new database file named sightings.db.
+
+# macOS or Linux
+```
+uvx --pre datasette sightings.db --create --root
+```
+
+# Windows (PowerShell)
+```
+uvx --pre datasette sightings.db --create --root
+```
+
+You should see startup logs in your terminal alongside a special URL containing a secret token to sign in as the root user.
+
+3. **Sign in as root**: copy the URL provided in your terminal, paste it into your web browser, and press enter. You should see the Datasette interface loaded with administrator permissions to create and alter tables.
+
+4. **Create tables and add data**: use the web interface to create new tables, insert data rows, alter column structures, and establish foreign key relationships between tables. You should see your newly created tables listed on the main database page.
+
+5. **Set label columns**: configure the label column for your tables so that related tables know which specific column to use when summarizing records. You should see your relationship views displaying descriptive labels instead of ID numbers.
+
+## Original source
+
+This workflow is based on a video by Simon Willison published as part of the Datasette Advent series, detailing table creation, data entry, and relationship management in Datasette 1.0.
+
+## Notes & variations
+
+* **Free-tier alternatives**: You can also install Datasette via standard pip if you prefer a traditional Python environment instead of uvx.
+* **Common mistake**: Forgetting to include the --root flag means you will not have the required permissions to create or alter tables through the web interface.
+* **Pro tip**: Keep your terminal window open while working, because closing it will stop the local Datasette server.
