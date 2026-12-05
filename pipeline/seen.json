@@ -32816,8 +32816,36 @@
     "de15f1ab776ef946a486d2b52fa1b3c5ef946f255f28b78da0b3dacbfa7245ba": {
       "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
       "date": "2026-12-04"
+    },
+    "d213939f5ce16c78ae700094bc1f4508e491c1666c156aa39f8914def3446af5": {
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
+      "date": "2026-12-05"
+    },
+    "88329a5d803f1a974292f9db8e068a9f7a5dff786886946644018d13be099c0a": {
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python",
+      "date": "2026-12-05"
+    },
+    "36e2399f9cd89ad6721186ccef29b91c9b56e9eb25be7834163bef409710804d": {
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
+      "date": "2026-12-05"
+    },
+    "4044c23321c899e4a26916cec74c7f2be28e84b1a478cbb51416aed12e7cbba8": {
+      "url": "https://simonwillison.net/2026/Dec/4/november",
+      "date": "2026-12-05"
+    },
+    "9a5232a51bdd9e1eafd8af38ae1b117e15a1c3192a7edb7ac935be459b03ddda": {
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
+      "date": "2026-12-05"
+    },
+    "18685a0cdcbc3d5a9859cdc5ab795fefed991e9fa7d60869cd2db863249398cb": {
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly",
+      "date": "2026-12-05"
+    },
+    "e653f47f0d5abace10267d62ff7abbf7ef5be34c1b75eded782df50f2eda0fb2": {
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+      "date": "2026-12-05"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 1
+  "dailyPage": 2
 }
