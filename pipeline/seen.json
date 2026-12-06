@@ -32844,8 +32844,24 @@
     "e653f47f0d5abace10267d62ff7abbf7ef5be34c1b75eded782df50f2eda0fb2": {
       "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
       "date": "2026-12-05"
+    },
+    "bca1cbf98923deb087f79e90787cd54a6dc4aa6cee5490a41255312cb2af175f": {
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "date": "2026-12-06"
+    },
+    "09824f11674c20af2708a66cd6b1e91e07308f9cc5dfe6cee0d02f7240d91de3": {
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "date": "2026-12-06"
+    },
+    "ef9424ed817adb68637d125456a00cf941329c700f63e6f308f77e46ee27fbf6": {
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "date": "2026-12-06"
+    },
+    "b8e046f8f19eeeee3e1acdabb0d5f0958059a5c4e5798cdc1defa5914ec0646a": {
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
+      "date": "2026-12-06"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 2
+  "dailyPage": 3
 }
