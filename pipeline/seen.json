@@ -32860,8 +32860,36 @@
     "b8e046f8f19eeeee3e1acdabb0d5f0958059a5c4e5798cdc1defa5914ec0646a": {
       "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
       "date": "2026-12-06"
+    },
+    "6a8fb3d375a1a5028528c588f6da98ab9ae68b9dd996a67b4ff6492434a2ee8a": {
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+      "date": "2026-12-07"
+    },
+    "8bf41c2345f4ad8045852fada13cacd8548ba865fb4fbfca76341a249a9c17ff": {
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "date": "2026-12-07"
+    },
+    "28c43d2154a2bcc2de1c995b54a37b3ffbd9c67df8637fe497682415a5fc4387": {
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+      "date": "2026-12-07"
+    },
+    "24c259f4c9d09747ff745db560e0a295ac8316b41edd5adca138ac968a267dac": {
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+      "date": "2026-12-07"
+    },
+    "261e674bd00772137d02bac9ad2778b1a21b746e1a68c2d310a855e7bca8e646": {
+      "url": "https://latent.space/p/aisys",
+      "date": "2026-12-07"
+    },
+    "d46886757902f8d6781075dd49cbef8ab3284ae69bc3fbfe2f38f4563882c695": {
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "date": "2026-12-07"
+    },
+    "d19a1cf9f7a4482b5998ea82ecec4abe49c9fee75bb744c97ef6d122933f491a": {
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "date": "2026-12-07"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 3
+  "dailyPage": 4
 }
