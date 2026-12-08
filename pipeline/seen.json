@@ -32888,8 +32888,52 @@
     "d19a1cf9f7a4482b5998ea82ecec4abe49c9fee75bb744c97ef6d122933f491a": {
       "url": "https://www.interconnects.ai/p/rsis-human-factors",
       "date": "2026-12-07"
+    },
+    "0b9d43594c10279178afd2032d70ec7533a7474731ff49679bb85abccbe4db3a": {
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic",
+      "date": "2026-12-08"
+    },
+    "7945d83fb147ec41f812a6475317d5dacc5d5066c25132aa08138a9299b2a427": {
+      "url": "https://simonwillison.net/2026/Dec/7/llm",
+      "date": "2026-12-08"
+    },
+    "d21e7b97af18e764c9bd727917b1afd7e5508263373a1d608456d2f28b3e1274": {
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
+      "date": "2026-12-08"
+    },
+    "b79e12ae96f93647a6cf1142254dee2dde0bb44005c708b7f63c272e540a2c6f": {
+      "url": "https://latent.space/p/apify",
+      "date": "2026-12-08"
+    },
+    "123c1a98fb81ded4774687170709d04b1bc4d67444dbc53172bcc3ad7ccdfc1e": {
+      "url": "https://latent.space/p/time-travel",
+      "date": "2026-12-08"
+    },
+    "79cdecd955bd0b919cb7c2275b9f844d679581710b3082b4b9758f0ae418cb70": {
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report",
+      "date": "2026-12-08"
+    },
+    "943b9bb16b67f25b746ec1f610414c965ec13c320a9b327752c6da5cc3029bf9": {
+      "url": "https://latent.space/p/multiply",
+      "date": "2026-12-08"
+    },
+    "0b2e21702675003ac837424aee928cff4b5ad93fb52fe2ad9c0f25176d1bf0a9": {
+      "url": "https://www.bensbites.com/p/i-dunno-why-i-make-some-things",
+      "date": "2026-12-08"
+    },
+    "4816f202c85eefc0393d95a32951162974955e95a06a2ba29d97fb1e07f4d3c3": {
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "date": "2026-12-08"
+    },
+    "21baa3a3dd6fd4ff7e596c62423a06d9cad3fd4a1c25db01d0cd834e26bd4c8b": {
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "date": "2026-12-08"
+    },
+    "988da494184f038d653b8d577a67bbf64aec9513ccd8a55cab11bb3764b40b59": {
+      "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+      "date": "2026-12-08"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 4
+  "dailyPage": 5
 }

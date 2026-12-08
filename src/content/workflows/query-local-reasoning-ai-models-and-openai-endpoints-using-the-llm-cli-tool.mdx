@@ -1,0 +1,108 @@
+---
+title: "Query Local Reasoning AI Models and OpenAI Endpoints Using the LLM CLI Tool"
+description: "Learn how to run and query local AI reasoning models and OpenAI-compatible endpoints directly from your command line using the LLM CLI tool."
+category: "coding"
+badge: "sourced"
+difficulty: "advanced"
+timeMinutes: 15
+jobToBeDone: "Run and query local LLM reasoning models via command line"
+tools:
+  - name: "LLM CLI"
+    url: "https://llm.datasette.io/"
+    pricing: "free"
+    affiliateUrl: ""
+  - name: "Datasette"
+    url: "https://datasette.io/"
+    pricing: "free"
+    affiliateUrl: ""
+  - name: "uvx"
+    url: "https://github.com/astral-sh/uv"
+    pricing: "free"
+    affiliateUrl: ""
+  - name: "llama-server"
+    url: "https://github.com/ggerganov/llama.cpp"
+    pricing: "free"
+    affiliateUrl: ""
+  - name: "Qwen"
+    url: "https://qwenlm.github.io/"
+    pricing: "free"
+    affiliateUrl: ""
+source:
+  url: "https://simonwillison.net/2026/Dec/7/llm/"
+  platform: "blog"
+  author: "Simon Willison"
+  postedAt: 2026-12-07
+score: 7
+ingestedAt: 2026-12-08
+nigeriaNotes: "This workflow requires downloading local AI model weights which can be several gigabytes in size, so it is best performed on a stable broadband connection rather than metered mobile data."
+nigeriaUseCases:
+  - persona: "student"
+    scenario: "Run open source AI models locally on an old laptop via the terminal to practice coding logic and debug programming assignments without using mobile data."
+  - persona: "employee"
+    scenario: "Query local AI models offline from your terminal to draft internal reports and review sensitive company documents securely without exposing data to the internet."
+tiktokUrl: ""
+published: true
+---
+
+## What this is, in plain English
+
+This workflow covers the LLM command line tool, a utility created by Simon Willison that lets you interact with artificial intelligence models directly from your computer terminal. Specifically, it highlights two advanced features: viewing reasoning tokens (the hidden steps an AI takes to think through a problem) and connecting to any OpenAI-compatible API endpoint in a single command.
+
+Because this tool relies on a command line interface (a text-based way to control your computer without clicking buttons) and involves setting up local servers like llama-server, it is classified as advanced. There is no simple copy-paste web recipe here, as the exact setup depends on your local hardware, which local AI models you download, and whether you are running a local server or a remote endpoint.
+
+This guide explains what the tools do and how they fit together so you can understand how to run local reasoning models on your own machine.
+
+## What you can use it for
+
+- **Query local models**: Send prompts to artificial intelligence models running entirely on your own computer hardware without needing an internet connection.
+- **Inspect reasoning steps**: View the internal reasoning tokens of advanced AI models displayed in your terminal as grey text while they generate answers.
+- **Connect custom endpoints**: Query any OpenAI-compatible API endpoint instantly using a single command without writing custom Python or JavaScript code.
+- **Analyze local images**: Pass local image files alongside text prompts to vision-capable models running on your local server.
+- **Manage model routing**: Use Datasette integrations to configure which artificial intelligence models are available within LLM for specific tasks.
+
+## Tools you need
+
+**LLM CLI** (free): A command line utility for interacting with large language models.
+
+**Datasette** (free): An open source tool for exploring and publishing data.
+
+**uvx** (free): A tool runner that lets you run Python command line tools instantly without installing them first.
+
+**llama-server** (free): A server application used to host and run large language models locally on your machine.
+
+**Qwen** (free): A family of open source artificial intelligence models capable of text and vision tasks.
+
+## How it actually works
+
+1. **Ensure prerequisites are installed**: You need a terminal environment and Python tooling installed on your computer. If you are using Windows, it is recommended to run these commands inside WSL (Windows Subsystem for Linux, a feature that lets you run a Linux environment on Windows).
+2. **Start your local server**: Launch your local model server using llama-server with your chosen model weights, such as Qwen, making sure it exposes an OpenAI-compatible API endpoint on port 8080.
+3. **Run the LLM command via uvx**: Use the `uvx` runner to execute the LLM command line tool without a permanent installation, pointing it at your local endpoint and passing your prompt and optional image files. For example, the author uses this command in the video demonstration:
+
+# macOS or Linux
+uvx llm openai endpoint http://localhost:8080/v1 --model Qwen4-35B-A3B 'describe this photo' -a pelicans.jpg --responses
+
+
+# Windows (PowerShell via WSL recommended)
+uvx llm openai endpoint http://localhost:8080/v1 --model Qwen4-35B-A3B 'describe this photo' -a pelicans.jpg --responses
+
+
+4. **Observe reasoning and output**: Watch the terminal as the model executes. Reasoning tokens will appear as grey text on standard error, and the final response will display below.
+5. **Manage models with Datasette**: Use the datasette-llm plugin interface to configure which models are available within LLM for your specific workflows.
+
+## Words you'll see, explained
+
+- **Command line interface (CLI)**: A text-based screen where you type instructions to your computer instead of clicking graphical buttons.
+- **Reasoning tokens**: The internal thinking steps an artificial intelligence model generates before producing its final answer.
+- **OpenAI-compatible API endpoint**: A web address that accepts commands in the exact format established by OpenAI, allowing alternative software to work with it seamlessly.
+- **uvx**: A utility that downloads and runs Python command line applications temporarily so you do not have to manually install them.
+- **Datasette**: An open source tool for exploring, querying, and publishing relational data.
+
+## Original source
+
+This workflow is based on Simon Willison's Datasette Advent calendar post from December 2026, where he demonstrates the LLM command line tool's new reasoning support, OpenAI endpoint integration, and Datasette agent management features.
+
+## Notes & variations
+
+- **Do you even need this?**: If you only need basic chat functions and do not require local model execution or command line scripting, web-based chat interfaces are much simpler alternatives.
+- **Free-tier limits**: All tools involved here are completely free and open source, with no subscription limits, though running large models locally is constrained entirely by your computer's memory and processing power.
+- **Common pitfall**: Forgetting to start your local llama-server before running the LLM command will result in a connection refused error in your terminal.
