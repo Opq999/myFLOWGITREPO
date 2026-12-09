@@ -32932,8 +32932,64 @@
     "988da494184f038d653b8d577a67bbf64aec9513ccd8a55cab11bb3764b40b59": {
       "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
       "date": "2026-12-08"
+    },
+    "10a8066c7528079ccf492403ff2c5e12233de5ee0b9c44e964af4afc74222b67": {
+      "url": "https://simonwillison.net/2026/Dec/9/datasette",
+      "date": "2026-12-09"
+    },
+    "f3d0d1f85de671d55fee2b62c401a22e23f946d9bcaa9cce53754059354b41e8": {
+      "url": "https://github.com/bilawalsidhu/gods-eye-view",
+      "date": "2026-12-09"
+    },
+    "243e51f0e7b2817f85a0d180ee9391c817fd6aa244ebe8859f68f5975448b13c": {
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town",
+      "date": "2026-12-09"
+    },
+    "29dc868a13d9ac7a36942b92de03015534ec99efebc0670dfcbd27a9ff1288bd": {
+      "url": "https://github.com/hindsightai/hindsight",
+      "date": "2026-12-09"
+    },
+    "a5f4f3db4ff7b76ef49abf82eeaf06a1294ac323e8ef2afddd4f6ee7478f2282": {
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api",
+      "date": "2026-12-09"
+    },
+    "00829eb7bb978102e7935eb35e9072079318f119779c1757d42c43a2ff290f57": {
+      "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+      "date": "2026-12-09"
+    },
+    "68e237af4f7af05aba02a40164c3b0270c616692fe712fcd21814dd0041eed13": {
+      "url": "https://simonwillison.net/2026/Dec/8/earshot",
+      "date": "2026-12-09"
+    },
+    "3fee02d1aa9e0915afbf1cd02de911488c8ae2f0196c924b2eecbba44f7ab0fc": {
+      "url": "https://simonwillison.net/2026/Dec/8/datasette",
+      "date": "2026-12-09"
+    },
+    "994db43a601690db60ccc5178e8caa3e6aa4ca0c1acda17001f269ae8d76fa78": {
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes",
+      "date": "2026-12-09"
+    },
+    "3d6e7e1fd93bd8f8a217329ebf50fbc5cecee5b7ef49c02499d7db5713da374c": {
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need",
+      "date": "2026-12-09"
+    },
+    "28093f77227eb7cb76965558baee4e02d5d7ea6da693f7c451a11c054f1ef74f": {
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "date": "2026-12-09"
+    },
+    "43db9794c5546acd7bc55447be942ee05c9590e4f9266293f1f1fca40eef13a9": {
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "date": "2026-12-09"
+    },
+    "39b148bd8d8c41677030d35ee1f19239e2dd747b4f37d5a87b3181467bed1466": {
+      "url": "https://huggingface.co/blog/recall-eval",
+      "date": "2026-12-09"
+    },
+    "bd198ac9deb5dc48357524b13c9b2d11d6b4326dd9b1561a7a0f2dd7fa549a5a": {
+      "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+      "date": "2026-12-09"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 5
+  "dailyPage": 0
 }
