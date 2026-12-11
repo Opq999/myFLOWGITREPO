@@ -32988,8 +32988,96 @@
     "bd198ac9deb5dc48357524b13c9b2d11d6b4326dd9b1561a7a0f2dd7fa549a5a": {
       "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
       "date": "2026-12-09"
+    },
+    "e319e827b9f376fb1affeb745d2e9e63d9621c877dc5f422007343b3349bcd03": {
+      "url": "https://news.ycombinator.com/item?id=50797510",
+      "date": "2026-12-11"
+    },
+    "e435c0fed7478319e099cfec26176997e9dafb06dc5b3223e5259edb6c43841b": {
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+      "date": "2026-12-11"
+    },
+    "0922c37109337755ccea58889ef0a080243372130ef562f4b1bfc35186235150": {
+      "url": "https://news.ycombinator.com/item?id=50806994",
+      "date": "2026-12-11"
+    },
+    "781227bf65710768c4dfb4d370b7add0e0e65af772d932580da52c58da13770d": {
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
+      "date": "2026-12-11"
+    },
+    "fb85f7578359e00ff2225e6a2b506e89dc1e28bdb63ab9345d40a0ac2f359cea": {
+      "url": "https://news.ycombinator.com/item?id=50774578",
+      "date": "2026-12-11"
+    },
+    "34fee8e29b83bd3d0a3b8cf066f873e4c87a0922bbe8a386396e97de81b6865b": {
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4",
+      "date": "2026-12-11"
+    },
+    "ec332e86b73945ff0a78100c83eeb3011f9e076ba216f324cd993c157d3d4ab1": {
+      "url": "https://news.ycombinator.com/item?id=50763084",
+      "date": "2026-12-11"
+    },
+    "349341b279e81783a98ed7e9f647857a4cdbe628ee8a679d6761e50c9d5985e6": {
+      "url": "https://simonwillison.net/2026/Dec/10/donate",
+      "date": "2026-12-11"
+    },
+    "a3145ac9eef417ef13aebe687c7878ec46d62c56dc4cce897294d57c4d825c16": {
+      "url": "https://news.ycombinator.com/item?id=50835699",
+      "date": "2026-12-11"
+    },
+    "f85627619834ce689027e3d3949700454c509e977c76af3b739b0c237ffaf512": {
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
+      "date": "2026-12-11"
+    },
+    "05efa4d4d0c6aa960a1901c5ad96db5d7b7b9346bbf3acf9bea47c97c6eecf35": {
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
+      "date": "2026-12-11"
+    },
+    "630bf434011006ccbf00baf70b1cece8419fd51c8f0966f08f0bb5d28633dff4": {
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+      "date": "2026-12-11"
+    },
+    "9e23a0f69ef60fff4dd76cc111ec7dc510b20e701846fdf19afeec1bae397fac": {
+      "url": "https://latent.space/p/lovable",
+      "date": "2026-12-11"
+    },
+    "d03d782adc9e39a100944a58aa0214e0405e01e826c9e29f59ae1faac0a45a80": {
+      "url": "https://latent.space/p/decision-models-security",
+      "date": "2026-12-11"
+    },
+    "3fba89d3e647e64dd0e6a09ec5acc5ee6342d00b6baad03a1e4261148c14a460": {
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus",
+      "date": "2026-12-11"
+    },
+    "413991a54afca56ae059823d72542f295994a7f6cb2ccbe7e2df2ae92b32f990": {
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "date": "2026-12-11"
+    },
+    "33270ab39ee3c0db26b8950466cbdcf1872ac2540418f36befb5a22286e005dd": {
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "date": "2026-12-11"
+    },
+    "83f53d7fcbd43b0dff8ade2931ba8bb9214a4eb9454d5e38b51562a3ae308641": {
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "date": "2026-12-11"
+    },
+    "cfa192dac0f252fe3815cdc3f90e805e593e67aceba4b2af22ce374aedbcf7ad": {
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "date": "2026-12-11"
+    },
+    "e139230d88f71be26c8c3aa1274fd5d13a42ac4739073f7c48b6ca0a2e7e876d": {
+      "url": "https://huggingface.co/blog/color-speech",
+      "date": "2026-12-11"
+    },
+    "361e2de483d07cc468862547da30c7273dc788a466511c88fac8d0b9e6a2bee1": {
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "date": "2026-12-11"
+    },
+    "19a48f0627d1a4ac6626f7b37ed13095930f9dfa82d71c24f5b9e826a41f746d": {
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+      "date": "2026-12-11"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 0
+  "dailyPage": 1
 }

@@ -1,0 +1,90 @@
+---
+title: "Run local LLMs inside Datasette to analyze data and build custom apps"
+description: "Learn how to run local language models inside Datasette using plugins to analyze your offline data and build custom web applications."
+category: "coding"
+badge: "sourced"
+difficulty: "advanced"
+timeMinutes: 30
+jobToBeDone: "Run local LLMs inside Datasette to analyze data and build custom apps"
+tools:
+  - name: "Datasette"
+    url: "https://datasette.io"
+    pricing: "free"
+    affiliateUrl: ""
+  - name: "llama.cpp"
+    url: "https://github.com/ggerganov/llama.cpp"
+    pricing: "free"
+    affiliateUrl: ""
+  - name: "uvx"
+    url: "https://github.com/astral-sh/uv"
+    pricing: "free"
+    affiliateUrl: ""
+source:
+  url: "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+  platform: "blog"
+  author: "Simon Willison"
+  postedAt: 2026-12-09
+score: 6
+ingestedAt: 2026-12-11
+nigeriaNotes: "Running local models requires downloading gigabytes of model files once (e.g. Qwen 3.5 4B is about 2.7 GB), which is heavy on data; once downloaded, it runs completely offline without consuming further internet data."
+tiktokUrl: ""
+published: false
+---
+
+## What this is, in plain English
+
+This workflow demonstrates how to run local LLMs (Large Language Models, the underlying AI technology that powers chat tools) directly inside Datasette, which is an open source tool for exploring and publishing data. By combining a local server tool called llama.cpp with specialized plugins, you can query your local databases, answer questions about your data, and even build custom dashboards entirely offline.
+
+Because this workflow involves running terminal commands, installing specific Python package runners, and managing large model files on your computer, it is classified as advanced. There is no simple copy-paste web browser recipe here, as the exact commands depend heavily on your operating system, whether you have a Mac or a Windows PC, and the specific model file sizes you choose to download.
+
+This approach is exceptionally powerful for developers or data hobbyists who want complete privacy, zero API costs, and the ability to work with sensitive data without sending it to external cloud servers.
+
+## What you can use it for
+
+- **Offline data exploration**: Query and analyze local SQLite databases using Qwen or other open weights models without an active internet connection.
+- **Custom dashboard generation**: Use the Datasette Apps plugin and AI agents to automatically build visual dashboards and web applications from your raw data tables.
+- **Private data analysis**: Explore sensitive datasets locally on your machine, ensuring your data never leaves your computer.
+
+## Tools you need
+
+- **Datasette** (free): An open source tool for exploring and publishing SQLite databases.
+- **llama.cpp** (free): A lightweight software library for running large language models locally on consumer hardware.
+- **uvx** (free): A fast Python package runner used to install and run tools instantly without manual environment setup.
+
+## How it actually works
+
+1. **Prepare your environment**: Ensure you have Python and the `uv` package manager installed on your computer so you can use the `uvx` command runner.
+2. **Download a sample database**: Grab a sample SQLite database file to practice with using a terminal command or by downloading it directly from the Datasette website.
+
+# macOS or Linux
+wget https://datasette.io/content.db
+
+# Windows (PowerShell)
+Invoke-WebRequest -Uri "https://datasette.io/content.db" -OutFile "content.db"
+
+3. **Start Datasette with the AI plugins**: Run the command below in your terminal to launch Datasette along with the plugins for local AI serving, agent querying, and app building. Note that the author ran this specific command on a Mac.
+
+# macOS or Linux
+uvx --with datasette-apps --with datasette-llama-server-mac --with datasette-agent datasette content.db --root --internal internal.db
+
+# Windows (PowerShell)
+uvx --with datasette-apps --with datasette-llama-server --with datasette-agent datasette content.db --root --internal internal.db
+
+4. **Interact with your local AI**: Once Datasette starts in your local web browser, use the Datasette Agent interface to prompt your local model (such as Qwen) to analyze the loaded `content.db` database and build custom views.
+
+## Words you'll see, explained
+
+- **LLM**: Large Language Model, an AI program trained on vast amounts of text to understand and generate human-like responses.
+- **Datasette**: An open source Python tool created by Simon Willison for exploring, querying, and publishing structured data.
+- **Subprocess**: A smaller program or process started by a main application to handle a specific background task, in this case running the local AI model server.
+- **SQLite**: A lightweight, file-based database format that stores entire databases in a single file on your computer.
+
+## Original source
+
+This workflow is based on a demonstration by Simon Willison published on his blog as part of his Advent series on December 9, 2026. He showcased how the new datasette-llama-server plugin allows users to seamlessly integrate local models like Qwen 3.5 and Qwen 4 with Datasette Agent and Datasette Apps.
+
+## Notes & variations
+
+- **Do you even need this?**: If you do not need local privacy or offline capabilities, you can achieve similar data querying results by uploading your database to cloud-based chat interfaces like ChatGPT or Claude, though those options require active internet and paid tiers for large files.
+- **Free-tier limits**: All tools involved here are fully open source and free, but running larger models like Qwen 4 (35B parameters) requires substantial computer memory, a powerful GPU, and tens of gigabytes of storage space.
+- **Common pitfall**: Trying to run large model files on a computer with insufficient RAM or without a compatible graphics card will cause the local server to run extremely slowly or crash entirely.
