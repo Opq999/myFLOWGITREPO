@@ -33108,8 +33108,28 @@
     "a0896579290995b9e3f2aa77ccfded24dd6d91f221fe8fbdeaeafab7fea7ede0": {
       "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
       "date": "2026-12-12"
+    },
+    "115ec7a0cef8ca4ed03a25e0fe91ebc395ccc25f7674f2e623084f64f47f70e3": {
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+      "date": "2026-12-13"
+    },
+    "26bdc348dc94e4e5cde6b0d807da7149ee58df2a71aef73973ec79d1f2613ee1": {
+      "url": "https://github.com/webpack/webpack",
+      "date": "2026-12-13"
+    },
+    "4f1ed4e7db7bfd1e87eb657c3e634e8dac20a4dcfd7e3f71a8abe3359a9d314d": {
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
+      "date": "2026-12-13"
+    },
+    "240177be74fdc221a7dd5acec4f155fc5ef37ab6576b70229b5b7609e41f68ea": {
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
+      "date": "2026-12-13"
+    },
+    "8a15e90209f96000ee12185085cedb69d33690360d9277ad9312da32c601d8e1": {
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "date": "2026-12-13"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 2
+  "dailyPage": 3
 }
