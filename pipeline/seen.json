@@ -33128,8 +33128,36 @@
     "8a15e90209f96000ee12185085cedb69d33690360d9277ad9312da32c601d8e1": {
       "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
       "date": "2026-12-13"
+    },
+    "83d52d3faa2f4487b67f97a987052c8ed6cfa836b39bc35a4788ba28697fa5dc": {
+      "url": "https://news.ycombinator.com/item?id=49246804",
+      "date": "2026-12-14"
+    },
+    "36f69b9bba569b8009a09041d569d3b45dd778e8f4834ab1f443049e765b8940": {
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "date": "2026-12-14"
+    },
+    "9b645e0b8a68f35a66b60418d0424eea4791f26d58761954333d54c2f65c773e": {
+      "url": "https://github.com/microsoft/ML-For-Beginners",
+      "date": "2026-12-14"
+    },
+    "697199470b779947ad5a24bbb9a0e1e5339927c4c8be2b0a60e2381641ececf5": {
+      "url": "https://news.ycombinator.com/item?id=50861666",
+      "date": "2026-12-14"
+    },
+    "24a6f104746736215ad3776d88148f433273d2fcf0f7114c2dd43c1abcdfcce7": {
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+      "date": "2026-12-14"
+    },
+    "9c15e014464735eb318029f45babf6e5a8e382958c53613f5e9aee86fcc6d550": {
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "date": "2026-12-14"
+    },
+    "4f797926632832c9705b30ce413f45434a4f8064710f789655e887a894c82a55": {
+      "url": "https://github.com/VoltAgent/claude-code-skills",
+      "date": "2026-12-14"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 3
+  "dailyPage": 4
 }

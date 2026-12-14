@@ -1,0 +1,128 @@
+---
+title: "Run Automated Multi-Phase Security Audits on Your Codebase with Cloudflare's Coding-Agent Skill"
+description: "Run automated multi-phase security audits on your codebase using a coding agent, generating detailed machine-readable findings and fix suggestions."
+category: "coding"
+badge: "sourced"
+difficulty: "advanced"
+timeMinutes: 90
+jobToBeDone: "Run automated multi-phase security audits on a codebase using a coding agent"
+tools:
+  - name: "Claude Code"
+    url: "https://code.claude.com"
+    pricing: "paid"
+    affiliateUrl: ""
+  - name: "Git"
+    url: "https://git-scm.com"
+    pricing: "free"
+    affiliateUrl: ""
+  - name: "Node.js"
+    url: "https://nodejs.org"
+    pricing: "free"
+    affiliateUrl: ""
+source:
+  url: "https://github.com/cloudflare/security-audit-skill"
+  platform: "github"
+  author: "cloudflare"
+  postedAt: 2026-12-09
+score: 7
+ingestedAt: 2026-12-14
+nigeriaNotes: "This workflow requires a paid coding agent subscription (like Claude Code) and active internet data to clone repositories and run API-backed agent steps, making it better suited for a stable Wi-Fi connection."
+nigeriaUseCases:
+  - persona: "student"
+    scenario: "Run an automated security audit on your final year project repository using Claude Code to catch hidden vulnerabilities before your departmental software defense."
+  - persona: "employee"
+    scenario: "Execute a multi-phase security review on your fintech startup codebase using Cloudflare's audit skill before submitting code changes for team review."
+tiktokUrl: ""
+published: true
+---
+
+## What this is, in plain English
+
+This is a security-audit skill created by Cloudflare designed to turn an AI coding agent into a thorough security auditor for software projects. A coding agent is an artificial intelligence tool that can read, write, and execute code within your terminal or development environment. This specific skill equips the agent to perform multi-phase security reviews, trace attack paths through code, and check changes against automated security rules.
+
+Because this workflow relies on developer tools, command line tools, and evolving repository structures, it cannot be reduced to a simple web-browser recipe. The exact setup commands depend on which coding harness you use, and the process requires real technical comfort with your terminal, Node.js, and version control.
+
+This guide explains what the tool does, how it is structured, and how to approach running it on your own codebase using standard developer instructions.
+
+## What you can use it for
+
+- **Automated vulnerability scanning**: Run multi-phase security checks across an entire codebase to uncover hidden defects and risky patterns.
+- **Branch comparison reviews**: Check security differences and potential regressions between a feature branch and your main branch.
+- **Threat modeling**: Automatically generate comprehensive threat model documentation files for software repositories.
+- **Independent verification**: Use isolated sub-agents to double-check findings and produce machine-readable reports detailing impact and suggested fixes.
+
+## Tools you need
+
+- **Claude Code** (paid): A terminal-based coding agent used to execute tasks and run the security skill.
+- **Git** (free): A version control tool (software for tracking changes in code) used to clone the repository containing the security skill.
+- **Node.js** (free): A JavaScript runtime environment (software that runs JavaScript outside a web browser) required to execute utility scripts within the skill.
+
+## How it actually works
+
+To set up and run this security audit skill, follow these steps in your terminal. Note that commands vary depending on whether you are using macOS, Linux, or Windows.
+
+1. **Clone the repository**: Download the security-audit-skill repository to your local machine using Git.
+
+```bash
+# macOS or Linux
+git clone https://github.com/cloudflare/security-audit-skill.git ~/src/security-audit-skill
+```
+
+```powershell
+# Windows (PowerShell)
+if (!(Test-Path "$HOME\src")) { New-Item -ItemType Directory -Force "$HOME\src" }
+git clone https://github.com/cloudflare/security-audit-skill.git "$HOME\src\security-audit-skill"
+```
+
+2. **Install the skill into your coding harness**: Copy the security-audit directory into your coding agent's specific skills folder with resolved links.
+
+```bash
+# macOS or Linux
+SKILLS="$HOME/.claude/skills"
+mkdir -p "$SKILLS"
+rm -rf "${SKILLS:?}/security-audit"
+cp -rL ~/src/security-audit-skill/skills/security-audit "$SKILLS/security-audit"
+```
+
+```powershell
+# Windows (PowerShell)
+$SKILLS="$HOME\.claude\skills"
+if (!(Test-Path "$SKILLS")) { New-Item -ItemType Directory -Force "$SKILLS" }
+if (Test-Path "$SKILLS\security-audit") { Remove-Item -Recurse -Force "$SKILLS\security-audit" }
+Copy-Item -Recurse -Path "$HOME\src\security-audit-skill\skills\security-audit" -Destination "$SKILLS\security-audit"
+```
+
+3. **Verify the installation**: Confirm that the skill configuration file is correctly placed.
+
+```bash
+# macOS or Linux
+ls "$SKILLS/security-audit/SKILL.md"
+```
+
+```powershell
+# Windows (PowerShell)
+Get-Item "$HOME\.claude\skills\security-audit\SKILL.md"
+```
+
+4. **Run the audit using your coding agent**: Start a new session with your coding agent inside the repository you want to check, and give it a plain-language prompt.
+
+```
+security audit this codebase
+```
+
+## Words you'll see, explained
+
+- **Coding agent**: An artificial intelligence assistant equipped with tools to read, edit, and execute code within a software project.
+- **Repository**: A central storage location where all the files and version history for a software project are kept.
+- **Symlink**: A shortcut or symbolic link pointing to another file or directory, which this workflow avoids in favor of direct copies to prevent version mixing.
+- **Node.js**: A software environment that lets your computer run JavaScript code outside of a web browser.
+
+## Original source
+
+This workflow is based on the cloudflare/security-audit-skill repository on GitHub, maintained by Cloudflare. It represents the foundational, single-repository starting point that evolved into Cloudflare's fleet-wide vulnerability discovery harness.
+
+## Notes & variations
+
+- **Do you even need this?**: If your project is very small or you only need basic syntax checking, standard linter tools or manual code reviews are simpler and free alternatives.
+- **Free-tier limits**: This skill requires a paid coding agent harness or API access tokens, which incur costs based on token usage and agent execution time.
+- **Common pitfall**: Default audits run no active code execution and only analyze text, meaning findings are strong leads rather than absolute proof. Always manually confirm reported defects before applying fixes.
