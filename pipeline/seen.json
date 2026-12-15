@@ -33156,8 +33156,36 @@
     "4f797926632832c9705b30ce413f45434a4f8064710f789655e887a894c82a55": {
       "url": "https://github.com/VoltAgent/claude-code-skills",
       "date": "2026-12-14"
+    },
+    "8ec3cd7e8139edf5e6171e1600fadbbff6e41399dfcb9802aabcd7a7f5a339c4": {
+      "url": "https://news.ycombinator.com/item?id=50812281",
+      "date": "2026-12-15"
+    },
+    "46472ac689c155d96089636ec9d231c6c4db8eef98ee5b0e58e836c1a2b51b32": {
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
+      "date": "2026-12-15"
+    },
+    "23c056fae31477055314a07589f3bd7caf359bc4dd5f42c61070df70c9695cbf": {
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
+      "date": "2026-12-15"
+    },
+    "a40257016a325c78c67da3bcee95d0fcccb51dbb9c8b9b41ac1361cdc76c421c": {
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
+      "date": "2026-12-15"
+    },
+    "c080168af43115891d8f07f613ff0f8c8e89599cd76646af4bba55368a2da15c": {
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+      "date": "2026-12-15"
+    },
+    "227cc7531f91ba329ec0cb52b84216692c125f8d9f3c099323749a13f77a1b01": {
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "date": "2026-12-15"
+    },
+    "ff4daafcc383bc0fc375e86d6e4b0359287edf315e80914f4ae5f66cf42ea0db": {
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "date": "2026-12-15"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 4
+  "dailyPage": 5
 }
