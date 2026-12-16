@@ -33184,8 +33184,76 @@
     "ff4daafcc383bc0fc375e86d6e4b0359287edf315e80914f4ae5f66cf42ea0db": {
       "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
       "date": "2026-12-15"
+    },
+    "846835537df51a8025b3aa6edccd64baab93009d18fcf74403a9ff321fc8285e": {
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "date": "2026-12-16"
+    },
+    "8a65a0a78a368085c9be3d8fe3aae87355fb704a733b7beb2472893d237e2953": {
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "date": "2026-12-16"
+    },
+    "a7a8d60a7c5cf62b75e14a5bc44df83c024ec4994c7d35a8cc765130decefa5d": {
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+      "date": "2026-12-16"
+    },
+    "5b77ba33d5d838fc3c979dad1c408b154139351c23f316150357b8261ab33777": {
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "date": "2026-12-16"
+    },
+    "1cf0eb372d8cb6e08b948741de5844b1206eb598f0fd4f77329ffc836e008b7e": {
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+      "date": "2026-12-16"
+    },
+    "c4885579cb69c9c48ddaaf6756522ea26d95d5809f7cd201eac0df98faf86591": {
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets",
+      "date": "2026-12-16"
+    },
+    "8ebac720af303d8a1e390bd7ed8e2be54e1f080253c0dcf5f3c8e88f8e8530f2": {
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511",
+      "date": "2026-12-16"
+    },
+    "cc41896e390f7538be73fb875d06feacdefa868ab6af54b0287247282fd52a0d": {
+      "url": "https://latent.space/p/harbor",
+      "date": "2026-12-16"
+    },
+    "bfa939b7875dc9525b230377db96cfe523fc8b550dd3d648c7ed126b38da7161": {
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89",
+      "date": "2026-12-16"
+    },
+    "5a5eced86ae50f41582d1fe244ba276fb36cda5c1fcad13c72472086231c1b82": {
+      "url": "https://www.bensbites.com/p/computers-and-feet",
+      "date": "2026-12-16"
+    },
+    "470c3da240f30e89a18916ad8aa08d9780053c990b7302239b26ece0f26c5584": {
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "date": "2026-12-16"
+    },
+    "b0322f4778df8572a95395999a4b5ec2d273d50ee5b2302b8a3cc89cbf625e0e": {
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "date": "2026-12-16"
+    },
+    "a83e276b86e03943633c2af14ef569cd6c8b8c2cc12483bd0b76d002856fca74": {
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "date": "2026-12-16"
+    },
+    "1e8315f87ebad291c6264fd015e0004a0a92eaa0295ec3b476650b720b7c6ace": {
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "date": "2026-12-16"
+    },
+    "b8d15c129b8995d54fb4d67d6bb7cdfff1b0c7ade9a8f12ab2e146aa4abe9cfa": {
+      "url": "https://huggingface.co/blog/phonon-small",
+      "date": "2026-12-16"
+    },
+    "93b7b93175665666f7ed8299c7fbf76d291e25ec7d7797cd22e9578ec088aabc": {
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "date": "2026-12-16"
+    },
+    "a07ea9273c66a06cd96856562b1e51bb650ca376983022031a2e1364bcbe79e7": {
+      "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+      "date": "2026-12-16"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 5
+  "dailyPage": 0
 }
