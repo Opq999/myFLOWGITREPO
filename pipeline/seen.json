@@ -33252,8 +33252,28 @@
     "a07ea9273c66a06cd96856562b1e51bb650ca376983022031a2e1364bcbe79e7": {
       "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
       "date": "2026-12-16"
+    },
+    "603302508d064f5ec378347788736c66c3953b33274af67791e841c4a37b7653": {
+      "url": "https://simonwillison.net/2026/Dec/16/datasette",
+      "date": "2026-12-16"
+    },
+    "f37ec12bed0b7396a4daafe73e2f4e662ef8828d86fc619a0ad23779848b5ea7": {
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
+      "date": "2026-12-16"
+    },
+    "b274f631b75044d1dbb70e3427f1616c52486d86c86a46c8c014d10eb264a4e0": {
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "date": "2026-12-16"
+    },
+    "21f8014500f758da61894386a45ede2866c5940745477e65c8f85b3c87fc53e6": {
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "date": "2026-12-16"
+    },
+    "691cda6ef4b472a77724a5a53f4a6bd2a4ee37d2c4c1a17eb0463ccfe08f9fa4": {
+      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "date": "2026-12-16"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 0
+  "dailyPage": 1
 }
