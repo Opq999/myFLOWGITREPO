@@ -33272,8 +33272,40 @@
     "691cda6ef4b472a77724a5a53f4a6bd2a4ee37d2c4c1a17eb0463ccfe08f9fa4": {
       "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
       "date": "2026-12-16"
+    },
+    "a6129dd3758b294f88105ce484ccfecc9a17424cd1540cd394e20ba5faaacd7b": {
+      "url": "https://news.ycombinator.com/item?id=50899739",
+      "date": "2026-12-17"
+    },
+    "1986f8ffe7740a502eefad5d11f0fa1d4aad43c45ff8c7b82a499d50a95936fd": {
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+      "date": "2026-12-17"
+    },
+    "0c113c9069004a966bb37149c03fa7912f217471651e7ff6150a67503d76808a": {
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
+      "date": "2026-12-17"
+    },
+    "feec7e60f78de38da802a8e4ea0409f3f90b5e8b4844dd3f9ad702e5df80bbec": {
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649",
+      "date": "2026-12-17"
+    },
+    "891ad5fb702b6514cc92bc3fd2c3bedc4b9b461f6ebf906f9bb3350de4ef6731": {
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026",
+      "date": "2026-12-17"
+    },
+    "1fad00c95fe3e1943995af265c77de3a16cd31769bc96462884c27064497070c": {
+      "url": "https://latent.space/p/langchain-agents",
+      "date": "2026-12-17"
+    },
+    "10080d6db9ea7e885083c1d28577cbb003fa86e773ebd01d6e43b3683eeb84e7": {
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
+      "date": "2026-12-17"
+    },
+    "2bd16db4d55b08098bf1b0f7dddf861f53bdf2b9e325c0167a054cb2d6dd1868": {
+      "url": "https://latent.space/p/dyno",
+      "date": "2026-12-17"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 1
+  "dailyPage": 2
 }
