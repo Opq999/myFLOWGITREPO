@@ -33304,8 +33304,72 @@
     "2bd16db4d55b08098bf1b0f7dddf861f53bdf2b9e325c0167a054cb2d6dd1868": {
       "url": "https://latent.space/p/dyno",
       "date": "2026-12-17"
+    },
+    "0a47a8499f4a4b0cb15ec4cb7f0635f2f75209f186b7ae84c33cb768af8725d2": {
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu",
+      "date": "2026-12-18"
+    },
+    "8b3ab1cf59458ed82bb2ab4d65d8a42314be8519ca283598f7d0930d160ae3bf": {
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+      "date": "2026-12-18"
+    },
+    "3ca93efdfa3c5790a25c3e70e1fdb78bb000c13f2d212582e7c353711a499164": {
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
+      "date": "2026-12-18"
+    },
+    "872a8b929c87769bee204905f59277430c725e50b27583383ed702db3c46ea0c": {
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+      "date": "2026-12-18"
+    },
+    "11f9faa2f1c43a76a3d70fe44b0f932817b49dc011d7b090e7a1f3e65f15e71b": {
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+      "date": "2026-12-18"
+    },
+    "fddf7091f40abcf84d8c16b2a85f661c41507c9b3e079f7c74dd08af88253099": {
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
+      "date": "2026-12-18"
+    },
+    "d5c838ae7e38afbc13fe71266ae8dfc775da07a4ccd2e508d061150e64e1318c": {
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide",
+      "date": "2026-12-18"
+    },
+    "51686469a15d35b54e5d9e2ef4421bbd9eb81b21f2cf7aa098e062d8ab945f10": {
+      "url": "https://latent.space/p/atlassian",
+      "date": "2026-12-18"
+    },
+    "52b6042a70b356cbc28870e2745c7258ab7b237eaafbe962f61979eac47b40ac": {
+      "url": "https://latent.space/p/ainews-claude-conjectures",
+      "date": "2026-12-18"
+    },
+    "bfb1dfb3f52ab1a91d7fdd0871062fb2734f12de87d09ce0f01850cc1da4fe99": {
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "date": "2026-12-18"
+    },
+    "69748ed582278ac19b50f77da7481342db8340b5dcbeb1b8a9289c3c9e085552": {
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "date": "2026-12-18"
+    },
+    "26040c66e29ca444920fb7a5c04f7a22c0c15d76e4eb6c75eb5519b7b2482ba2": {
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "date": "2026-12-18"
+    },
+    "ee706ac258555a120e8475b68f23cdcadeb1b7a9212ccbb7fa0c6f2ab183c2f1": {
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "date": "2026-12-18"
+    },
+    "995fb32450b59999efcb1b63dc72ad74e35037f69a3138ec9a39de93a6c915b1": {
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "date": "2026-12-18"
+    },
+    "41ca1e71c1d1023b9e2cd0d5cb79fc1e61f924480c79ee382c3e66631c2c636d": {
+      "url": "https://huggingface.co/blog/smolswarm",
+      "date": "2026-12-18"
+    },
+    "70abe34753ccddb756000da22dfcf3019d0f2fb5073509c29ce226307caf813a": {
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+      "date": "2026-12-18"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 2
+  "dailyPage": 3
 }
