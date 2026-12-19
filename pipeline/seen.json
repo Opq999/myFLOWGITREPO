@@ -33368,8 +33368,52 @@
     "70abe34753ccddb756000da22dfcf3019d0f2fb5073509c29ce226307caf813a": {
       "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
       "date": "2026-12-18"
+    },
+    "cfcf886565751b0217ba5edc2191d9b8d3bc2de17d9665aed8173f70233516e3": {
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "date": "2026-12-19"
+    },
+    "29cedc996d6b20418c3ea319ae7ad598b4213bc670d0683f08114370e2f9e6ab": {
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+      "date": "2026-12-19"
+    },
+    "8956cff2ccaa8ffc0bf1c14fec412a4d09701f4ec6b338552582dffd87cff887": {
+      "url": "https://github.com/nocodb/nocodb",
+      "date": "2026-12-19"
+    },
+    "25836cce9a584c550cc7203332dfe9f10479a540dbac1d932507389e1ccbcc4f": {
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+      "date": "2026-12-19"
+    },
+    "59056a2989d41c4a322ed9a826393176d7d3777b7f4d5e412c6687cd72459193": {
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
+      "date": "2026-12-19"
+    },
+    "7d7402a027ce7cb36d1a3d15fdaf4895325892e201bdccf7d4420322deffda15": {
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+      "date": "2026-12-19"
+    },
+    "c8b759bbf9024fbb85df5b7e1dec5b97e0312807ea99cf23894b283790ec7b7d": {
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all",
+      "date": "2026-12-19"
+    },
+    "cf7ad457584481b0b1fdc2f0711674fed220adbccb0b05e6fd5ce7af5613bca9": {
+      "url": "https://latent.space/p/ainews-gpt-live-1-2",
+      "date": "2026-12-19"
+    },
+    "9ea9505149d7f4a81493f87c833ba6a78cafb90659ad88b8ecea5d82048f8aa4": {
+      "url": "https://latent.space/p/databricks-unity-ontology",
+      "date": "2026-12-19"
+    },
+    "3fbbf264c926e4723d65e5366e74b44c79a93c3198758494ae95f83272338af3": {
+      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "date": "2026-12-19"
+    },
+    "6cca9118be0c4ecd99ed94d3fc67e9c5ab7cb8e2754b239de3a9206f93217cf0": {
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "date": "2026-12-19"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 3
+  "dailyPage": 4
 }

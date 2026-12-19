@@ -1,0 +1,75 @@
+---
+title: "Search Open Data Portals and Import Data into Datasette"
+description: "Learn how to search government open data portals and import datasets directly into Datasette using your browser without any setup."
+category: "coding"
+badge: "sourced"
+difficulty: "intermediate"
+timeMinutes: 15
+jobToBeDone: "Search open data portals and import data directly into Datasette"
+tools:
+  - name: "Datasette Lite"
+    url: "https://lite.datasette.io"
+    pricing: "free"
+    affiliateUrl: ""
+  - name: "Datasette"
+    url: "https://datasette.io"
+    pricing: "free"
+    affiliateUrl: ""
+source:
+  url: "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+  platform: "blog"
+  author: "Simon Willison"
+  postedAt: 2026-12-18
+score: 7
+ingestedAt: 2026-12-19
+nigeriaNotes: "Datasette Lite runs entirely inside your browser, meaning it uses zero mobile data after the initial page load. It is great for low-bandwidth environments."
+nigeriaUseCases:
+  - persona: "student"
+    scenario: "Import a CSV file of public health statistics from an open data portal into an in-browser database to analyze demographic trends for a final year research project without installing desktop software."
+  - persona: "employee"
+    scenario: "Load structured JSON records from a government open data portal into a local browser table to quickly query and extract figures for an upcoming management report."
+tiktokUrl: ""
+published: true
+---
+
+## What this is, in plain English
+
+Datasette is a tool for exploring and publishing data, making it easy to turn spreadsheets or databases into searchable web pages. Datasette Lite is a version of that tool that runs entirely inside your web browser using WebAssembly (a technology that lets code run safely in your browser), requiring no installation or server setup.
+
+This workflow covers two plugins created by Simon Willison for importing data effortlessly. Because these tools rely on browser environments and specific plugin ecosystems that evolve quickly, this entry explains the core concepts and how to explore them directly rather than offering a rigid, permanent click path.
+
+## What you can use it for
+
+- Search Socrata government open data portals (which host public records and statistics) straight from your data environment.
+- Import comma separated values, tab separated values, and JSON data directly into an interactive table without writing SQL queries.
+- Explore public datasets offline or on mobile once the page has loaded.
+
+## Tools you need
+
+- **Datasette Lite** (free): an in-browser version of Datasette that lets you run database tools without installing anything.
+- **Datasette** (free): an open-source tool for exploring and publishing data.
+
+## How it actually works
+
+1. Open your browser and go to the Datasette Lite website.
+2. Navigate to the interface where plugins can be tested or loaded.
+3. Use the search plugin to look for datasets on supported open data portals like Socrata.
+4. Use the import plugin to paste a direct URL to a CSV, TSV, or JSON file to pull it into your local browser table.
+5. Query and browse your imported data locally inside the browser page.
+
+## Words you'll see, explained
+
+- **Plugin**: an add-on piece of software that gives a main program extra features.
+- **Socrata**: a software platform used by many city and national governments to host public datasets.
+- **CSV**: comma separated values, a simple file format for storing tables of data.
+- **JSON**: JavaScript Object Notation, a standard text format for sharing structured data.
+
+## Original source
+
+This workflow is based on Simon Willison's Datasette Advent calendar series, specifically day 18, detailing new plugins for searching open data portals and importing files into Datasette Lite.
+
+## Notes & variations
+
+- **Do you even need this?**: If you only need a quick look at a spreadsheet, standard tools like Google Sheets or Excel will work, but Datasette is much better for querying structured data like a database.
+- **Free-tier limits**: Datasette Lite is fully free and runs inside your browser memory, meaning very large datasets might slow down or crash your mobile browser.
+- **Common pitfall**: Trying to import massive files on a weak mobile connection or limited phone memory will cause the browser tab to freeze.
