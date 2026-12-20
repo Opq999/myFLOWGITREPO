@@ -33412,8 +33412,24 @@
     "6cca9118be0c4ecd99ed94d3fc67e9c5ab7cb8e2754b239de3a9206f93217cf0": {
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
       "date": "2026-12-19"
+    },
+    "5602dab254674f2cd18708f2605721da0a31d574febaab79cfcaf3a3ce61561c": {
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+      "date": "2026-12-20"
+    },
+    "feacb1c4ff8cc40fe8968227f51c7d07eb067ef1b4030f12e1068ce0dfb00d28": {
+      "url": "https://github.com/trycua/cua",
+      "date": "2026-12-20"
+    },
+    "8033923ccfbafa08423c38b82c4ebff5dc22aaf78c78f9b7384928e08b3467d0": {
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "date": "2026-12-20"
+    },
+    "44160f617ac5c8cede396cf673836169b8138d74ed9e179a335881991e607b75": {
+      "url": "https://github.com/walidboulanouar/freefall",
+      "date": "2026-12-20"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 4
+  "dailyPage": 5
 }
