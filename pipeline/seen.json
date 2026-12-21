@@ -33428,8 +33428,28 @@
     "44160f617ac5c8cede396cf673836169b8138d74ed9e179a335881991e607b75": {
       "url": "https://github.com/walidboulanouar/freefall",
       "date": "2026-12-20"
+    },
+    "13aad096794888b0e1b7e7b23a40ae50727bb4f86f3ea3f4fa8b214e67612b95": {
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+      "date": "2026-12-21"
+    },
+    "d613713582a82efc6b15e938b7ec3e57c878bd6a79c2b07fc6876371d88cc3c7": {
+      "url": "https://github.com/BaaRai/ARTEX",
+      "date": "2026-12-21"
+    },
+    "7eca088c428ad4edb36b209f6e3db00c62358a710e695e2a27dce4439bb21e1e": {
+      "url": "https://latent.space/p/yc-ai",
+      "date": "2026-12-21"
+    },
+    "c5324f23ea2e54f86d56503bb37668d7f027d1b45a0bbe926cbf1e3f7da330f4": {
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "date": "2026-12-21"
+    },
+    "52890464b930b8e67fe19c59a1fa2cc44da6553cc815283b74f3861ec4517c8c": {
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "date": "2026-12-21"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 5
+  "dailyPage": 0
 }

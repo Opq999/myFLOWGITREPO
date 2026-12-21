@@ -1,0 +1,91 @@
+---
+title: "Create Fully Styled Short Films Using Code and Coding Agents with Lemo-Opuscar"
+description: "Generate fully styled short films using code and coding agents with Lemo-Opuscar, a toolbox of 99 film styles built for Claude Code."
+category: "content-creation"
+badge: "sourced"
+difficulty: "advanced"
+timeMinutes: 30
+jobToBeDone: "Generate fully styled short films using code and coding agents"
+tools:
+  - name: "Claude Code"
+    url: "https://code.claude.com"
+    pricing: "paid"
+    affiliateUrl: ""
+  - name: "Blender"
+    url: "https://www.blender.org"
+    pricing: "free"
+    affiliateUrl: ""
+source:
+  url: "https://github.com/lemomo-ai/lemo-opuscar"
+  platform: "github"
+  author: "lemomo-ai"
+  postedAt: 2026-11-26
+score: 9
+ingestedAt: 2026-12-21
+nigeriaNotes: "This workflow uses an advanced paid coding agent tool and downloads style repositories, which can consume a noticeable amount of mobile data. A stable Wi-Fi connection is strongly recommended."
+nigeriaUseCases:
+  - persona: "entrepreneur"
+    scenario: "Generate a stylish 30 second promotional animation for a new tech startup using code-rendered visual styles and local terminal commands."
+  - persona: "student"
+    scenario: "Build a stylized animated explainer video for a final year computer science project presentation using python rendering scripts."
+tiktokUrl: ""
+published: true
+---
+
+## What this is, in plain English
+
+Lemo-Opuscar is an open-source toolkit that provides 99 different visual film styles for AI coding agents. Instead of using a traditional video generation model, it relies on code execution to build and render short films based on style prompts and your custom stories.
+
+Because this workflow requires running a specialized coding agent command line tool (Claude Code) and managing local terminal environments, it is an advanced concept entry. The exact underlying scripts and plugin execution logic live directly inside the repository and update frequently, meaning there is no simple copy-and-paste web recipe that works without a development setup.
+
+## What you can use it for
+
+- **Generate explainer videos**: Make visual explainers for products, services, or local businesses using distinct code-rendered artistic styles.
+- **Create product launches**: Build stylish promotional clips for small business offerings without needing expensive video editing suites.
+- **Produce music videos**: Direct AI-generated animated shorts timed and styled to match artistic concepts.
+- **Render data visualizations**: Turn raw measurements or public scan data into cinematic style studies, such as LiDAR quarry surveys.
+
+## Tools you need
+
+- **Claude Code** (paid): A command-line coding agent tool that executes instructions and manages plugins.
+- **Blender** (free): Open-source 3D creation software used to run Python-based rendering scripts for certain styles.
+
+## How it actually works
+
+1. **Open your terminal**: Access your command line environment to run plugin installation commands.
+2. **Install the plugin**: Use the Claude Code marketplace command to add the repository skills. For macOS or Linux, run:
+
+```bash
+# macOS or Linux
+claude plugin marketplace add lemomo-ai/lemo-opuscar
+claude plugin install lemo-opuscar@lemolab
+```
+
+For Windows users, run the equivalent PowerShell commands inside your terminal environment:
+
+```powershell
+# Windows (PowerShell)
+claude plugin marketplace add lemomo-ai/lemo-opuscar
+claude plugin install lemo-opuscar@lemolab
+```
+
+3. **Pick a style from the gallery**: Browse the official GitHub repository or documentation to choose one of the 99 available film styles and note its folder name or English title.
+4. **Prompt the agent**: Give the coding agent a natural language instruction specifying the chosen style, your subject matter, and any desired length or narration details. For example, ask it to make a film in a specific style about your family business.
+5. **Let the agent build the film**: The tool downloads the necessary guides and style prompts to your local machine, and builds the project output in your working directory.
+
+## Words you'll see, explained
+
+- **Coding agent**: An artificial intelligence tool that can read instructions, write files, and execute commands in your terminal.
+- **Repository**: A central storage location for software code and project files, usually hosted on GitHub.
+- **Plugin**: An add-on software component that adds specific new features to an existing application.
+- **Terminal**: A text-based interface used to run commands and manage software on your computer.
+
+## Original source
+
+Created by Lemomo on GitHub, the lemo-opuscar project provides a comprehensive toolbox of film styles and demo films generated entirely through code execution rather than traditional video models.
+
+## Notes & variations
+
+- **Do you even need this?**: If you only need basic video editing or simple social media clips, standard video apps or free phone editors require much less setup.
+- **Free-tier limits**: Claude Code is a developer product that requires paid API access or a subscription, meaning there is no completely free tier for running the agent itself.
+- **Common pitfall**: Using older or unsupported AI models instead of the recommended Claude Opus or Fable models can cause the styles and code execution to render incorrectly.

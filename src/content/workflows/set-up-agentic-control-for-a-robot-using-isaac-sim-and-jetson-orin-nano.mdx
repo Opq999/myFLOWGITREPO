@@ -1,0 +1,115 @@
+---
+title: "Set up agentic control for a robot using Isaac Sim and Jetson Orin Nano"
+description: "Learn how to configure agentic control for a robot using NVIDIA Isaac Sim and a Jetson Orin Nano with local vision and language models."
+category: "coding"
+badge: "sourced"
+difficulty: "advanced"
+timeMinutes: 120
+jobToBeDone: "Set up agentic control for a robot using Isaac Sim and Jetson Orin Nano"
+tools:
+  - name: "Isaac Sim"
+    url: "https://developer.nvidia.com/isaac-sim"
+    pricing: "free"
+    affiliateUrl: ""
+  - name: "Jetson Orin Nano"
+    url: "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin-nano/"
+    pricing: "paid"
+    affiliateUrl: ""
+  - name: "NVIDIA Cosmos"
+    url: "https://www.nvidia.com/en-us/cosmos/"
+    pricing: "free"
+    affiliateUrl: ""
+  - name: "Nemotron 3.5 Bolt"
+    url: "https://developer.nvidia.com/nemo"
+    pricing: "free"
+    affiliateUrl: ""
+  - name: "Docker"
+    url: "https://www.docker.com"
+    pricing: "freemium"
+    affiliateUrl: ""
+source:
+  url: "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+  platform: "blog"
+  author: "Hugging Face - Blog"
+  postedAt: 2026-12-21
+score: 7
+ingestedAt: 2026-12-21
+nigeriaNotes: "This advanced robotics workflow requires high-end physical hardware including an NVIDIA GPU workstation and a Jetson Orin Nano kit, plus heavy downloads for simulator images and local AI models, making it very data-intensive and unsuitable for free-tier mobile setups."
+nigeriaUseCases:
+  - persona: "student"
+    scenario: "As an electronics engineering undergraduate at UNILAG, deploy a robotics control project on a Jetson Orin Nano to test edge AI models for your final year design defense."
+  - persona: "employee"
+    scenario: "As a robotics software engineer at an automation firm, use Isaac Sim to test navigation models in a virtual office environment before flashing the code to physical hardware."
+tiktokUrl: ""
+published: true
+---
+
+## What this is, in plain English
+
+This workflow demonstrates how to build an agentic control system for a robot named Microduck using NVIDIA Isaac Sim (a physics-based 3D simulator for robotics) and an NVIDIA Jetson Orin Nano (a small, powerful computer designed for edge AI and robotics).
+
+Because this setup bridges heavy simulation software running on a Linux GPU workstation with physical edge hardware running local AI models (NVIDIA Cosmos and Nemotron 3.5 Bolt), it is an advanced engineering workflow. There is no simple copy-paste recipe here, as the exact installation steps, network configurations, and hardware dependencies live inside the official repository and change as the tools update.
+
+This guide breaks down what the system does, the tools involved, and how to approach the hardware-in-the-loop setup using the official source materials.
+
+## What you can use it for
+
+- **Test robot applications safely**: Simulate robot navigation, scene understanding, and motion commands in a virtual office café before deploying code to physical hardware.
+- **Run local vision-language agents**: Use local models like NVIDIA Cosmos and Nemotron running on a Jetson device to process camera feeds and text commands without relying on cloud APIs.
+- **Build hardware-in-the-loop workflows**: Connect simulation environments directly to edge computing hardware to evaluate real-time performance under controlled conditions.
+
+## Tools you need
+
+- **Isaac Sim** (free): A robotics simulation application running on a Linux GPU workstation.
+- **Jetson Orin Nano** (paid): An edge AI developer kit running the local robot control software and language models.
+- **NVIDIA Cosmos** (free): A vision-language model used to analyze video from the robot camera.
+- **Nemotron 3.5 Bolt** (free): A local language model used for text interpretation and tool selection.
+- **Docker** (freemium): A container platform used to pull and run the Isaac Sim simulator image.
+
+## How it actually works
+
+1. **Prepare your Linux workstation**: Ensure your Linux computer has an NVIDIA GPU, Docker installed with NVIDIA GPU support, and enough disk space to pull the Isaac Sim simulator image.
+2. **Pull the Isaac Sim simulator image**: Open your terminal and pull the container image using Docker.
+
+```bash
+# macOS or Linux
+docker pull nvcr.io/nvidia/isaac-sim:6.2.0
+```
+
+3. **Clone the Microduck repository on your workstation**: Download the project code and run the workstation setup script to configure the Python environment and verify GPU access.
+
+```bash
+# macOS or Linux
+git clone https://github.com/NVIDIA-AI-IOT/Microduck-with-Jetson
+cd Microduck-with-Jetson
+bash scripts/setup_workstation.sh
+```
+
+4. **Set up the Jetson Orin Nano**: Install the latest NVIDIA JetPack SDK on your Jetson Orin Nano, connect it to your network, and ensure your workstation can reach it via SSH.
+5. **Clone and run the Jetson setup script**: Clone the same repository onto your Jetson device and execute the setup script to install the Hermes agent, robot services, WebRTC camera support, and local model runtimes.
+
+```bash
+# macOS or Linux
+git clone https://github.com/NVIDIA-AI-IOT/Microduck-with-Jetson.git
+cd Microduck-with-Jetson
+bash scripts/setup_jetson.sh
+```
+
+6. **Verify the connection**: Confirm that your workstation browser can reach the Jetson WebRTC media connection, then launch the simulation and agent application.
+
+## Words you'll see, explained
+
+- **Hardware-in-the-loop (HIL)**: A setup where simulation software interacts with real physical computing hardware like a Jetson board.
+- **Vision-Language Model (VLM)**: An AI model capable of understanding both images and text input.
+- **WebRTC**: A technology that enables real-time video and audio streaming directly in a web browser.
+- **Newton Physics Engine**: The simulation engine inside Isaac Sim that calculates realistic physical movements and collisions.
+
+## Original source
+
+This workflow is based on a blog post by Oluwaseun Doherty, Oyindamola Omotuyi, Aditya Sahu, Aaron Young, and Chitoku Yato published on the Hugging Face Blog, detailing agentic control of Microduck using Isaac Sim and Jetson Orin Nano.
+
+## Notes & variations
+
+- **Do you even need this?**: If you are not building physical robotics or testing edge AI hardware, simpler cloud-based language model tutorials require zero specialized hardware and cost nothing.
+- **Free-tier limits**: While the software tools and models are free or open-weight, the required physical hardware (GPU workstation and Jetson Orin Nano kit) carries a significant financial cost.
+- **Common pitfall**: Mismatching software versions between the workstation setup and the Jetson Orin Nano will break the communication bridge, so ensure you clone the exact same repository revision on both devices.
