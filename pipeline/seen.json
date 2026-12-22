@@ -33448,8 +33448,48 @@
     "52890464b930b8e67fe19c59a1fa2cc44da6553cc815283b74f3861ec4517c8c": {
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "date": "2026-12-21"
+    },
+    "8ebce5f7b4b9b2275b292036d73c469f194fbd19aed16d6ba72f6aaed0b084cb": {
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "date": "2026-12-22"
+    },
+    "96f349ad0804e67be952798790c211f68d772e7d11210ef363f57216052fafe9": {
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "date": "2026-12-22"
+    },
+    "a7b0c6bc3d1ffe1c50dfda29ac5475f38dfde75761c5d274c8ddb447dbf6809f": {
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files",
+      "date": "2026-12-22"
+    },
+    "45befbe68c0dbf7976d255ca1943edc3e5631bf4ce9d4a62052da11749384096": {
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+      "date": "2026-12-22"
+    },
+    "ee5146fb78421f966190c7a8a29e8428ace322b89bcf75786626b0ef1e365837": {
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
+      "date": "2026-12-22"
+    },
+    "b39a1e6e406bafbee21f26f98ca265542139a92e050edb8546267284b0c7466a": {
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "date": "2026-12-22"
+    },
+    "67626c11204e8ab4f9dea6b14845afa606a4e6a87b259e3358b0e833a76e48a5": {
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "date": "2026-12-22"
+    },
+    "1afe433fb07a4c8ddd93a69cf3e8ac644e00930de7b40c02fad27d5309246ec0": {
+      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "date": "2026-12-22"
+    },
+    "1a072e66fbee39d71945c67e70d640579368f4d5f813fd1328ee7fd7822013c3": {
+      "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+      "date": "2026-12-22"
+    },
+    "7e60241a8b0de5f78b209848f7fc2ed4ea51ac44de3a2876413a4cace276b17d": {
+      "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+      "date": "2026-12-22"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 0
+  "dailyPage": 1
 }
