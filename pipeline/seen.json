@@ -33488,8 +33488,44 @@
     "7e60241a8b0de5f78b209848f7fc2ed4ea51ac44de3a2876413a4cace276b17d": {
       "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
       "date": "2026-12-22"
+    },
+    "fde318c80e4b4db026c5bb828215bccc332fd83472e756ff69a390d75a1d7131": {
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+      "date": "2026-12-23"
+    },
+    "09e764d8e7ce7bb52d74dd4e8c6f2522d715cdb7db6026d37c5cb2170f923db0": {
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+      "date": "2026-12-23"
+    },
+    "c25c9f08a59442b56edf3688caad3d12944ead0e753dc8011257dd6591ee2e11": {
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+      "date": "2026-12-23"
+    },
+    "50cf734ff5980a81f1e985806947b26ead825f822f281298ad2dd3bbadf2122c": {
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "date": "2026-12-23"
+    },
+    "0f2acb62b22c7ce9fdcda2ad69750563f234c2d3a5f854e271e222831cb70d7e": {
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+      "date": "2026-12-23"
+    },
+    "521b7c3410a36b949f14a3e690ab8da1f9ab2f2b7b47f26ddc126c07d2e4c32b": {
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation",
+      "date": "2026-12-23"
+    },
+    "a58c9b0e9cd2f8a76eb9926a401972d4c9555955e86291f5be92bcb192571c29": {
+      "url": "https://latent.space/p/openai-agentic-modes",
+      "date": "2026-12-23"
+    },
+    "09b27102f9e3d31b1cee6e40893e2166949683e87970660741f7a71d33394458": {
+      "url": "https://latent.space/p/ainews-openhands-micro1",
+      "date": "2026-12-23"
+    },
+    "b153d72044275f4cbb12cdb31be6a17dcbde5c8d3547204d536d5af5bf40bce2": {
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+      "date": "2026-12-23"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 1
+  "dailyPage": 2
 }
