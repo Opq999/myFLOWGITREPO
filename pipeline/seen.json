@@ -33524,8 +33524,16 @@
     "b153d72044275f4cbb12cdb31be6a17dcbde5c8d3547204d536d5af5bf40bce2": {
       "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
       "date": "2026-12-23"
+    },
+    "61805c940f9adc71ee99591f01df21cbb0261a146dd580aad91d8be4d7cc0664": {
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+      "date": "2026-12-24"
+    },
+    "179e6b4e36091a02e021caf879cbf30fe6a607c190dd0cf8bd911992bfaba160": {
+      "url": "https://latent.space/p/ainews-agent-oversight",
+      "date": "2026-12-24"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 2
+  "dailyPage": 3
 }
