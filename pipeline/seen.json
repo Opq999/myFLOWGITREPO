@@ -33532,8 +33532,32 @@
     "179e6b4e36091a02e021caf879cbf30fe6a607c190dd0cf8bd911992bfaba160": {
       "url": "https://latent.space/p/ainews-agent-oversight",
       "date": "2026-12-24"
+    },
+    "3175c72fe25a3278f0af49d5770162891a20c1ec2ba6a812ef16c7be39332f7a": {
+      "url": "https://github.com/DovAmir/awesome-design-patterns",
+      "date": "2026-12-25"
+    },
+    "3b13013f89636cb21dc9ba984b745a35c7afca96a7832201b1e5a60c3b7384f6": {
+      "url": "https://news.ycombinator.com/item?id=51014003",
+      "date": "2026-12-25"
+    },
+    "6808078777b577340b4852edd799fae4fb53f7ee2a46022a38138181c9b8ae09": {
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "date": "2026-12-25"
+    },
+    "ab31e03bd1d23021b73e5f01e909da8a1b9d6ceb8e5ebd75836c50f1a59c3b52": {
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "date": "2026-12-25"
+    },
+    "8fa5dc6547451b699068d8fb763fe75b3e141a6f7f2bf387f42dcdb533dcbec6": {
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town",
+      "date": "2026-12-25"
+    },
+    "0e22d903f4b1962074e08a4f68d0536d39019b467aa8bb2643e44e7fbb4ef3bc": {
+      "url": "https://latent.space/p/greptile",
+      "date": "2026-12-25"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 3
+  "dailyPage": 4
 }
