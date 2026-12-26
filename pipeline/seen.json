@@ -33556,8 +33556,20 @@
     "0e22d903f4b1962074e08a4f68d0536d39019b467aa8bb2643e44e7fbb4ef3bc": {
       "url": "https://latent.space/p/greptile",
       "date": "2026-12-25"
+    },
+    "6cd86eead6df60771d0defcc05598824ee79cf7dd90ae192afde206b7cf80555": {
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "date": "2026-12-26"
+    },
+    "c7faf1fe2db2f94c570a6fe9d9a2d138116985c7a78f62b953db7d78358442f1": {
+      "url": "https://github.com/gofiber/fiber",
+      "date": "2026-12-26"
+    },
+    "f5edce44daa7d00f9f06fbf95c578474bae8eae08530f8d8ff2bdc5b26d492b3": {
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines",
+      "date": "2026-12-26"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 4
+  "dailyPage": 5
 }
