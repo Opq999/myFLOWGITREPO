@@ -33568,8 +33568,32 @@
     "f5edce44daa7d00f9f06fbf95c578474bae8eae08530f8d8ff2bdc5b26d492b3": {
       "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines",
       "date": "2026-12-26"
+    },
+    "bd28c6e529969bc7921617bbd1ae1651b8456e002edf64c9823b68538ae62480": {
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+      "date": "2026-12-27"
+    },
+    "a50d216def4cada3ac1d6bd9512e497b052d49f9084d6ea2d5a35aafd2c4e7ee": {
+      "url": "https://github.com/cursor/plugins",
+      "date": "2026-12-27"
+    },
+    "e47576676425218ae7ecc06c5104ebd0c2e1f2fe4a55e395196aa7ae2fd9eb0e": {
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+      "date": "2026-12-27"
+    },
+    "ad904a51b17698545e1f9452b2e8893f7d715786e5e5ed8175f8d76ac6a47693": {
+      "url": "https://github.com/google/skills",
+      "date": "2026-12-27"
+    },
+    "57aa2403c8e75b79c011007ae80da85413a27a8abbd30be4825ee0500a86120e": {
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+      "date": "2026-12-27"
+    },
+    "63ff82b1c011110db1a28c58c3b775bec5e5ccb1069fc09161e79f2f96147fb9": {
+      "url": "https://latent.space/p/goodfire-2",
+      "date": "2026-12-27"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 5
+  "dailyPage": 0
 }
