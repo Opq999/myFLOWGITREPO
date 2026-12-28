@@ -33592,8 +33592,16 @@
     "63ff82b1c011110db1a28c58c3b775bec5e5ccb1069fc09161e79f2f96147fb9": {
       "url": "https://latent.space/p/goodfire-2",
       "date": "2026-12-27"
+    },
+    "7b8f6bed15377215c3c75756683162c8373e27a4a0db9ff3220532a5dbf70524": {
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "date": "2026-12-28"
+    },
+    "60a6b5d2a2d1a114a403b0a58373c4e088ad2e03ca1a53de1b6d81cb164fa207": {
+      "url": "https://latent.space/p/ai-media-2026",
+      "date": "2026-12-28"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 0
+  "dailyPage": 1
 }
