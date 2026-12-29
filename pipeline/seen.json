@@ -33600,8 +33600,12 @@
     "60a6b5d2a2d1a114a403b0a58373c4e088ad2e03ca1a53de1b6d81cb164fa207": {
       "url": "https://latent.space/p/ai-media-2026",
       "date": "2026-12-28"
+    },
+    "7d8995f5808e4cfb19c2236de4d5e0f9d3d1e26e783d6c0e76614d319cb23d32": {
+      "url": "https://latent.space/p/ainews-declaude",
+      "date": "2026-12-29"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 1
+  "dailyPage": 2
 }
