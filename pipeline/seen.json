@@ -33604,8 +33604,48 @@
     "7d8995f5808e4cfb19c2236de4d5e0f9d3d1e26e783d6c0e76614d319cb23d32": {
       "url": "https://latent.space/p/ainews-declaude",
       "date": "2026-12-29"
+    },
+    "6b1b7a4e2537f2fb8cba947527c8221e2887b0f1dc0efbf03b1ed5c94cfa0251": {
+      "url": "https://news.ycombinator.com/item?id=51066020",
+      "date": "2026-12-30"
+    },
+    "a9672faeed382c7ebf793122b10ba523b1fe176cf5320dd45f2accc3800e37c5": {
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "date": "2026-12-30"
+    },
+    "dc1245866190dc029ad36165a91c32d51c08bc3b858f467d65f192180d62bc94": {
+      "url": "https://github.com/MemPalace/mempalace",
+      "date": "2026-12-30"
+    },
+    "7576effde48e39524747f9242ef4ac293fcd61b90f237c85aae9a25331ced016": {
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+      "date": "2026-12-30"
+    },
+    "2e3587f8971567adad587c043eaaf8ce17a4fb7d683a0badc9e4a4c6b8ada71d": {
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+      "date": "2026-12-30"
+    },
+    "b43fb694a8894f0715bc7801bd2ab133a0ed73babbeb45655a494b552b01ca29": {
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "date": "2026-12-30"
+    },
+    "dc54a4d66734c30f501b26fdd78a0dca173c5b34758e9434552e6ce1eda74378": {
+      "url": "https://latent.space/p/ainews-gemini-4-breach",
+      "date": "2026-12-30"
+    },
+    "ec7ba34467225292d5006ed82f435c0d304bac13ae61df0a8276502b53c8f0af": {
+      "url": "https://latent.space/p/dailygram",
+      "date": "2026-12-30"
+    },
+    "70961d99ec51cab74dd121b11947913a16e69fdbc95c33ace7de454a3d84709f": {
+      "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "date": "2026-12-30"
+    },
+    "2fe1c20379334ee31b618bb28df48b30deccbc058e1d09d8e718fb30f0d2ec3c": {
+      "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+      "date": "2026-12-30"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 2
+  "dailyPage": 3
 }
