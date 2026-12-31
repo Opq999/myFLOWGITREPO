@@ -33644,8 +33644,24 @@
     "2fe1c20379334ee31b618bb28df48b30deccbc058e1d09d8e718fb30f0d2ec3c": {
       "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
       "date": "2026-12-30"
+    },
+    "c35b107a1ee42b691858fafdf0134ac3d3b357a932de08eacd79f72df1150bf6": {
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo",
+      "date": "2026-12-31"
+    },
+    "568e564024f6f6c895886b23b291b56f3e4d9e724611d8e1efea158f5e319973": {
+      "url": "https://github.com/storytold/craft-anything",
+      "date": "2026-12-31"
+    },
+    "6c6b4e45485d880482066d27f0c61c5e442c4d3dae0aa14c61499705764d6bea": {
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure",
+      "date": "2026-12-31"
+    },
+    "1c49c8b3fb0eefbb1d7be0190c03cff554aee9605e7a73324966ccf9f03f5178": {
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "date": "2026-12-31"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 3
+  "dailyPage": 4
 }
