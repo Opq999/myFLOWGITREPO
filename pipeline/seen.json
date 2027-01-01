@@ -33660,8 +33660,36 @@
     "1c49c8b3fb0eefbb1d7be0190c03cff554aee9605e7a73324966ccf9f03f5178": {
       "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
       "date": "2026-12-31"
+    },
+    "791bba1623b3285366bcf0de52702b4e8a73c7fe92b261d3d9f545ade9ec0a36": {
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins",
+      "date": "2027-01-01"
+    },
+    "3aa32745f514d339e8cbe0d1c130f319d2a973e06099e00b5fc5a4f71a6679ec": {
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "date": "2027-01-01"
+    },
+    "716bb1da2d4dc130f5e49b20334a66e4c03e54de8b2da6175f6b724103a47c87": {
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel",
+      "date": "2027-01-01"
+    },
+    "1ccd002b76f4572a309aad40366aaf00c22955908494ebb8414995f06f0593c8": {
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "date": "2027-01-01"
+    },
+    "efc7735ea2f7f5ed0cd15006b2e705da104a9ef86bde62715c43c525afc1b28f": {
+      "url": "https://latent.space/p/ainews-grok-5",
+      "date": "2027-01-01"
+    },
+    "c66c256b97437811cd1a693d2159e3285417d9cfa1603fe018ffdbe73afc4f5f": {
+      "url": "https://latent.space/p/2026-recap",
+      "date": "2027-01-01"
+    },
+    "bd9980bea6647d2dc4f8e89d2c244bc84f14c5ba1382e4b41b59e29afd65ebc0": {
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "date": "2027-01-01"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 4
+  "dailyPage": 5
 }
