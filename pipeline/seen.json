@@ -33688,8 +33688,28 @@
     "bd9980bea6647d2dc4f8e89d2c244bc84f14c5ba1382e4b41b59e29afd65ebc0": {
       "url": "https://huggingface.co/blog/agentic-resource-discovery",
       "date": "2027-01-01"
+    },
+    "8b77aa5fb04a71cb707635a80fdc1790cbf11ce0fbd088c324d04f75c5cef7d7": {
+      "url": "https://simonwillison.net/2027/Jan/2/trivial",
+      "date": "2027-01-02"
+    },
+    "77383522472ad221375470892ffe370fc81b18ff780ca857b6ce6fcb23113315": {
+      "url": "https://github.com/jaywcjlove/linux-command",
+      "date": "2027-01-02"
+    },
+    "aafb8bd68d2a675eb3edf592f137fc343c134558f629d40584bd3742f803c375": {
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "date": "2027-01-02"
+    },
+    "bdc902021b0e8f8712883868da2e4ee8ac021d2f8377be0f03d31e8f8f5fefb6": {
+      "url": "https://github.com/The-Art-of-Hacking/h4cker",
+      "date": "2027-01-02"
+    },
+    "31ab13a5eb07652fcd22a878ba78d42541b14eddc9c729ef7bae660a6558e818": {
+      "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+      "date": "2027-01-02"
     }
   },
   "backfillPage": 23,
-  "dailyPage": 5
+  "dailyPage": 0
 }
